@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "version": "1.0.0",
+  "minecraft": "26.2",
+  "loader": "fabric",
+  "allowedRoots": [
+    "mods",
+    "config"
+  ],
+  "files": [
+    {
+      "path": "config/autosync-test.txt",
+      "content": "AutoSync test pack\nMinecraft: 26.2\nLoader: fabric\nVersion: 1.0.0\n"
+    }
+  ],
+  "delete": []
+}

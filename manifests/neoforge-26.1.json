@@ -1,0 +1,17 @@
+{
+  "schema": 1,
+  "version": "1.0.0",
+  "minecraft": "26.1",
+  "loader": "neoforge",
+  "allowedRoots": [
+    "mods",
+    "config"
+  ],
+  "files": [
+    {
+      "path": "config/autosync-test.txt",
+      "content": "AutoSync test pack\nMinecraft: 26.1\nLoader: neoforge\nVersion: 1.0.0\n"
+    }
+  ],
+  "delete": []
+}

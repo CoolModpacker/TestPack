@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "id": "testpack",
+  "name": "Тестовая сборка AutoSync",
+  "variants": {
+    "forge-1.20.1": {
+      "version": "1.0.0",
+      "manifest": "manifests/forge-1.20.1.json"
+    },
+    "fabric-1.20.1": {
+      "version": "1.0.0",
+      "manifest": "manifests/fabric-1.20.1.json"
+    },
+    "fabric-1.21.1": {
+      "version": "1.0.0",
+      "manifest": "manifests/fabric-1.21.1.json"
+    },
+    "neoforge-1.21.1": {
+      "version": "1.0.0",
+      "manifest": "manifests/neoforge-1.21.1.json"
+    },
+    "fabric-26.1": {
+      "version": "1.0.0",
+      "manifest": "manifests/fabric-26.1.json"
+    },
+    "fabric-26.2": {
+      "version": "1.0.0",
+      "manifest": "manifests/fabric-26.2.json"
+    },
+    "fabric-26.3": {
+      "version": "1.0.0",
+      "manifest": "manifests/fabric-26.3.json"
+    },
+    "neoforge-26.1": {
+      "version": "1.0.0",
+      "manifest": "manifests/neoforge-26.1.json"
+    },
+    "neoforge-26.2": {
+      "version": "1.0.0",
+      "manifest": "manifests/neoforge-26.2.json"
+    },
+    "neoforge-26.3": {
+      "version": "1.0.0",
+      "manifest": "manifests/neoforge-26.3.json"
+    }
+  }
+}
